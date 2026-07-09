@@ -44,11 +44,11 @@
     "eyebrow": "El gym por dentro",
     "h2": "Así se <span class=\"text-ambar\">entrena</span> en CETAR",
     "galeria": [
-      { "src": "/img/g-1.webp", "alt": "Atleta haciendo peso muerto con barra en CETAR Training", "span": "md:col-span-2 md:row-span-2" },
-      { "src": "/img/g-2.webp", "alt": "Zona de pesas y máquinas del gimnasio CETAR en Laureles", "span": "" },
-      { "src": "/img/g-3.webp", "alt": "Rack de mancuernas listo para entrenar en CETAR", "span": "" },
-      { "src": "/img/g-4.webp", "alt": "Entrenamiento de fuerza con mancuerna en CETAR Training", "span": "" },
-      { "src": "/img/g-5.webp", "alt": "Levantamiento con barra en el gimnasio CETAR de Laureles", "span": "" }
+      { "src": "/img/g-1.webp", "alt": "Coach experto de CETAR Training junto a las máquinas del gimnasio", "span": "md:col-span-2 md:row-span-2" },
+      { "src": "/img/g-2.webp", "alt": "Zona de pesas y mancuernas del gimnasio CETAR en Laureles", "span": "" },
+      { "src": "/img/g-3.webp", "alt": "Suplementos y nutrición deportiva disponibles en CETAR Training", "span": "" },
+      { "src": "/img/g-4.webp", "alt": "Letrero con el logo de CETAR Training & Nutrition en el gimnasio", "span": "" },
+      { "src": "/img/g-5.webp", "alt": "Fachada de CETAR Training en la Cra 72, Laureles, Medellín", "span": "" }
     ]
   },
   "ubicacionHead": {
