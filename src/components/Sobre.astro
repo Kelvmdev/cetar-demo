@@ -1,0 +1,40 @@
+---
+// "El gym" — imagen de comunidad/interior + texto con badge de comunidad
+import site from '../data/site.json';
+const { comunidad } = site.marca;
+const features = site.sobreFeatures;
+const s = site.sobre;
+---
+<section id="el-gym" class="bg-negro py-20 md:py-28">
+  <div class="mx-auto grid max-w-[1240px] items-center gap-10 px-6 md:grid-cols-2 md:gap-14">
+    <div class="reveal relative">
+      <img
+        src="/img/sobre.webp"
+        alt="Comunidad entrenando y motivándose en el gimnasio CETAR Training"
+        loading="lazy"
+        class="aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl"
+      />
+      <div class="absolute -bottom-5 -right-4 rounded-xl bg-ambar px-5 py-4 text-center text-white shadow-xl md:-right-6">
+        <b class="block font-display text-3xl leading-none">{comunidad}</b>
+        <small class="font-slab text-[0.72rem] font-semibold uppercase tracking-widest">comunidad</small>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <p class="mb-5 flex items-center gap-3.5 font-slab text-[0.9rem] font-semibold uppercase tracking-[.18em] text-crema">
+        <span class="h-0.5 w-10 bg-ambar"></span>{s.eyebrow}
+      </p>
+      <h2 class="font-display text-[clamp(2rem,4.5vw,3.4rem)] font-normal uppercase leading-[1.02]" set:html={s.h2}></h2>
+      <p class="mt-6 text-[1.05rem] leading-relaxed text-crema/85">
+        {s.parrafo}
+      </p>
+      <ul class="mt-8 grid grid-cols-2 gap-4 text-sm">
+        {features.map(([ic, t]) => (
+          <li class="flex items-center gap-3 rounded-lg border border-white/10 bg-negro2 px-4 py-3">
+            <span class="text-xl" aria-hidden="true">{ic}</span><span class="font-semibold text-crema/90">{t}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>

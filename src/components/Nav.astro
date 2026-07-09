@@ -1,0 +1,106 @@
+---
+import site from '../data/site.json';
+const links = site.nav;
+const wa = site.contacto.whatsappUrl;
+const { direccionFull, whatsappDisplay } = site.contacto;
+---
+
+<!-- header fijo: transparente sobre el hero, sólido al hacer scroll -->
+<header id="site-header" class="fixed inset-x-0 top-0 z-40 transition-colors duration-300">
+  <!-- línea roja de marca -->
+  <div class="papel-picado" aria-hidden="true"></div>
+  <!-- barra utilitaria -->
+  <div class="border-b border-white/10 bg-negro2 text-[0.78rem] text-tenue">
+    <div class="mx-auto flex max-w-[1240px] flex-wrap justify-center gap-x-6 gap-y-1 px-6 py-2 text-center sm:justify-between">
+      <span><span aria-hidden="true">📍</span> {direccionFull}</span>
+      <span><span aria-hidden="true">🚫</span> Sin permanencia · WhatsApp <b class="font-bold text-ambar2">{whatsappDisplay}</b></span>
+    </div>
+  </div>
+
+  <nav aria-label="Principal" class="bg-gradient-to-b from-negro2/80 to-transparent">
+    <div class="mx-auto flex max-w-[1240px] items-center justify-between px-6 py-4">
+      <!-- logo real de CETAR -->
+      <a href="/#inicio" class="leading-none" aria-label="CETAR Training — inicio">
+        <img src="/img/logo-cetar.png" alt="CETAR Training" width="326" height="64" class="h-[2.5rem] w-auto sm:h-[2.9rem] [filter:drop-shadow(0_1px_8px_rgba(0,0,0,.6))]" />
+      </a>
+
+      <!-- links escritorio -->
+      <ul class="hidden items-center gap-8 font-slab text-[1.05rem] font-semibold uppercase tracking-[.06em] min-[900px]:flex">
+        {links.map((l) => (
+          <li>
+            <a href={l.href} class="text-crema/85 [text-shadow:0_1px_8px_rgba(0,0,0,.5)] transition hover:text-ambar2 hover:opacity-100">{l.label}</a>
+          </li>
+        ))}
+      </ul>
+
+      <a
+        href={wa}
+        class="hidden items-center gap-2 rounded-lg bg-ambar px-5 py-2.5 font-slab text-[0.95rem] font-bold uppercase tracking-[.03em] text-white transition active:scale-95 hover:-translate-y-0.5 hover:bg-[#b90f24] hover:shadow-[0_10px_24px_-8px_rgba(224,18,43,.7)] min-[900px]:inline-flex"
+        ><span aria-hidden="true">💬</span> WhatsApp</a
+      >
+
+      <!-- hamburguesa móvil -->
+      <button
+        id="burger"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="menu-movil"
+        class="flex h-11 w-11 flex-col items-center justify-center gap-1.5 min-[900px]:hidden"
+      >
+        <span class="block h-0.5 w-6 rounded bg-crema"></span>
+        <span class="block h-0.5 w-6 rounded bg-crema"></span>
+        <span class="block h-0.5 w-6 rounded bg-crema"></span>
+      </button>
+    </div>
+
+    <!-- menú móvil -->
+    <div
+      id="menu-movil"
+      class="hidden border-t border-white/10 bg-negro2/95 px-6 py-4 backdrop-blur min-[900px]:hidden"
+    >
+      <ul class="flex flex-col gap-1 font-slab text-base font-semibold uppercase tracking-[.06em]">
+        {links.map((l) => (
+          <li><a href={l.href} class="block py-2 text-crema/90 hover:text-ambar2">{l.label}</a></li>
+        ))}
+        <li>
+          <a href={wa} class="mt-2 inline-flex items-center gap-2 rounded-lg bg-ambar px-5 py-2.5 font-bold uppercase text-white transition active:scale-95"
+            ><span aria-hidden="true">💬</span> Escríbenos por WhatsApp</a
+          >
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // header sólido al hacer scroll
+  const hdr = document.getElementById('site-header');
+  const onScroll = () => hdr?.classList.toggle('scrolled', window.scrollY > 30);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // menú móvil
+  const b = document.getElementById('burger');
+  const m = document.getElementById('menu-movil');
+  b?.addEventListener('click', () => {
+    const open = m?.classList.toggle('hidden') === false;
+    b.setAttribute('aria-expanded', String(open));
+    b.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  });
+  const cerrar = (devolverFoco = false) => {
+    m?.classList.add('hidden');
+    b?.setAttribute('aria-expanded', 'false');
+    b?.setAttribute('aria-label', 'Abrir menú');
+    if (devolverFoco) b?.focus();
+  };
+  m?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => cerrar()));
+  // Esc cierra y devuelve el foco al botón; clic fuera solo cierra
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !m?.classList.contains('hidden')) cerrar(true);
+  });
+  document.addEventListener('click', (e) => {
+    if (m?.classList.contains('hidden')) return;
+    const t = e.target as Node;
+    if (!m.contains(t) && !b?.contains(t)) cerrar();
+  });
+</script>

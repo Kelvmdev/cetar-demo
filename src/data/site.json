@@ -1,0 +1,103 @@
+{
+  "url": "https://cetar-demo.vercel.app",
+  "contacto": {
+    "whatsapp": "573002562501",
+    "whatsappUrl": "https://wa.me/573002562501",
+    "whatsappDisplay": "300 256 2501",
+    "instagram": "https://instagram.com/cetar_training",
+    "direccionL1": "Cra 72 #2-46",
+    "direccionL2": "Laureles, Medellín",
+    "direccionFull": "Cra 72 #2-46 — Laureles, Medellín",
+    "horario": "Lun–Vie · 5:00 a.m. – 10:00 p.m. · Sáb y Dom · 7:00 a.m. – 4:00 p.m.",
+    "horarioCorto": "Lun a Dom · horario amplio",
+    "mapQuery": "CETAR Training, Cra 72 #2-46, Laureles, Medellín",
+    "lat": "6.2454307",
+    "lon": "-75.5908821"
+  },
+  "marca": {
+    "nombre": "CETAR Training",
+    "tagline": "Gimnasio en Laureles, Medellín. Sin permanencia, coaches expertos y nutrición deportiva — entrena con propósito.",
+    "comunidad": "2.5K"
+  },
+  "hero": {
+    "eyebrow": "Gimnasio en Laureles, Medellín",
+    "h1": "Entrena <span class=\"text-ambar\">sin ataduras</span>,<br />avanza con propósito.",
+    "parrafo": "Coaches expertos, planes personalizados y nutrición deportiva en el corazón de Laureles. Sin inscripción ni cláusula de permanencia: llegas, entrenas y creces.",
+    "ctaPrimario": "Escríbenos por WhatsApp",
+    "ctaSecundario": "Ver servicios",
+    "stats": [
+      ["0", "Cláusulas de permanencia"],
+      ["1 a 1", "Planes semi y personalizados"],
+      ["EN", "English friendly · expats"]
+    ]
+  },
+  "sobre": {
+    "eyebrow": "El gym",
+    "h2": "Un gym <span class=\"text-ambar\">sin ataduras</span> en el corazón de Laureles",
+    "parrafo": "En CETAR entrenas libre: sin inscripción ni cláusula de permanencia. Coaches expertos te acompañan con rutinas hechas para tu cuerpo y tu meta, con nutrición deportiva para que cada esfuerzo rinda. Aquí te rodeas de gente con propósito — y sí, recibimos extranjeros: we're English friendly."
+  },
+  "serviciosHead": {
+    "eyebrow": "Lo que hacemos",
+    "h2": "Todo para que <span class=\"text-ambar\">entrenes en serio</span>"
+  },
+  "ambiente": {
+    "eyebrow": "El gym por dentro",
+    "h2": "Así se <span class=\"text-ambar\">entrena</span> en CETAR",
+    "galeria": [
+      { "src": "/img/g-1.webp", "alt": "Atleta haciendo peso muerto con barra en CETAR Training", "span": "md:col-span-2 md:row-span-2" },
+      { "src": "/img/g-2.webp", "alt": "Zona de pesas y máquinas del gimnasio CETAR en Laureles", "span": "" },
+      { "src": "/img/g-3.webp", "alt": "Rack de mancuernas listo para entrenar en CETAR", "span": "" },
+      { "src": "/img/g-4.webp", "alt": "Entrenamiento de fuerza con mancuerna en CETAR Training", "span": "" },
+      { "src": "/img/g-5.webp", "alt": "Levantamiento con barra en el gimnasio CETAR de Laureles", "span": "" }
+    ]
+  },
+  "ubicacionHead": {
+    "eyebrow": "Dónde estamos",
+    "h2": "Te esperamos en <span class=\"text-ambar\">Laureles</span>"
+  },
+  "cta": {
+    "h2": "Empieza a entrenar sin ataduras",
+    "parrafo": "Cuéntanos tu meta y te decimos cómo arrancar — planes, horarios y precios. Te respondemos por WhatsApp al toque.",
+    "boton": "Escríbenos por WhatsApp"
+  },
+  "nav": [
+    { "href": "/#inicio", "label": "Inicio" },
+    { "href": "/#servicios", "label": "Servicios" },
+    { "href": "/#el-gym", "label": "El gym" },
+    { "href": "/#galeria", "label": "Galería" },
+    { "href": "/#ubicacion", "label": "Ubicación" }
+  ],
+  "pilares": [
+    { "ic": "🚫", "t": "Sin permanencia", "s": "Sin inscripción ni contratos" },
+    { "ic": "🎯", "t": "Coaches expertos", "s": "Te guían de verdad" },
+    { "ic": "🥗", "t": "Nutrición deportiva", "s": "Come para rendir" },
+    { "ic": "🌎", "t": "English friendly", "s": "Recibimos expats" }
+  ],
+  "sobreFeatures": [
+    ["🚫", "Sin cláusula de permanencia"],
+    ["🎯", "Coaches expertos"],
+    ["🥗", "Nutrición deportiva"],
+    ["🌎", "English friendly · expats"]
+  ],
+  "servicios": [
+    { "ic": "🏋️", "t": "Rutinas personalizadas", "s": "Un plan diseñado para tu cuerpo y tu meta, no una rutina genérica." },
+    { "ic": "👥", "t": "Planes semi-personalizados", "s": "Entrena en grupo pequeño con el seguimiento de un coach." },
+    { "ic": "🥇", "t": "Personal training 1 a 1", "s": "Acompañamiento total: técnica, progreso y motivación en cada sesión." },
+    { "ic": "🥗", "t": "Nutrición deportiva", "s": "Asesoría y suplementación para que el esfuerzo se vea en resultados." },
+    { "ic": "☕", "t": "Cafetería saludable", "s": "Recárgate después de entrenar con comida real y rica." },
+    { "ic": "🤝", "t": "Comunidad con propósito", "s": "Te rodeas de gente que también va en serio. La energía se contagia." }
+  ],
+  "faqHead": {
+    "eyebrow": "Preguntas frecuentes",
+    "h2": "Lo que todos <span class=\"text-ambar\">preguntan</span>"
+  },
+  "faq": [
+    { "q": "¿Tengo que firmar permanencia?", "a": "No. En CETAR entrenas sin inscripción ni cláusula de permanencia. Sin ataduras: entrenas mientras te sirva, sin contratos que te amarren." },
+    { "q": "¿Dónde queda CETAR?", "a": "Estamos en la Cra 72 #2-46, barrio Laureles, Medellín. Escríbenos por WhatsApp al 300 256 2501 y te ubicamos fácil." },
+    { "q": "¿Tienen planes personalizados?", "a": "Sí: rutinas personalizadas, planes semi-personalizados en grupo pequeño y personal training uno a uno, según tu meta y tu nivel." },
+    { "q": "¿Ofrecen nutrición deportiva?", "a": "Sí. Contamos con asesoría de nutrición deportiva y suplementación para que tu entrenamiento rinda de verdad, además de cafetería saludable." },
+    { "q": "Do you speak English?", "a": "Yes — CETAR is English friendly. We welcome expats and foreign members. Message us on WhatsApp and we'll help you get started." },
+    { "q": "¿Cómo empiezo a entrenar?", "a": "Escríbenos por WhatsApp al 300 256 2501, cuéntanos tu meta y te decimos horarios, planes y cómo arrancar. Fácil y sin compromiso." }
+  ],
+  "maker": { "name": "PixelWeb", "url": "https://mi-portafolio-eta-hazel.vercel.app/" }
+}

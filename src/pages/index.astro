@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import Servicios from '../components/Servicios.astro';
+import Sobre from '../components/Sobre.astro';
+import Ambiente from '../components/Ambiente.astro';
+import Ubicacion from '../components/Ubicacion.astro';
+import Faq from '../components/Faq.astro';
+import CTA from '../components/CTA.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout>
+  <Nav />
+  <main id="contenido" tabindex="-1">
+    <Hero />
+    <Servicios />
+    <Sobre />
+    <Ambiente />
+    <Ubicacion />
+    <Faq />
+    <CTA />
+  </main>
+  <Footer />
+</Layout>

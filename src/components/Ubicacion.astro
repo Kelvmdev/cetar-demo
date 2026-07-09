@@ -1,0 +1,66 @@
+---
+import site from '../data/site.json';
+const wa = site.contacto.whatsappUrl;
+const { direccionFull, horario, whatsappDisplay, lat, lon } = site.contacto;
+const head = site.ubicacionHead;
+const mapEmbed = `https://www.google.com/maps?q=${lat},${lon}&z=17&hl=es&output=embed`;
+const mapLink = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}`;
+---
+<section id="ubicacion" class="bg-negro2 py-20 md:py-28">
+  <div class="mx-auto grid max-w-[1240px] gap-10 px-6 md:grid-cols-2 md:gap-14">
+    <div class="reveal">
+      <p class="mb-5 flex items-center gap-3.5 font-slab text-[0.9rem] font-semibold uppercase tracking-[.18em] text-crema">
+        <span class="h-0.5 w-10 bg-ambar"></span>{head.eyebrow}
+      </p>
+      <h2 class="font-display text-[clamp(2rem,4.5vw,3.4rem)] font-normal uppercase leading-[1.02]" set:html={head.h2}></h2>
+
+      <div class="mt-8 space-y-5 text-crema/90">
+        <div class="flex gap-4">
+          <span class="text-xl" aria-hidden="true">📍</span>
+          <div><p class="font-bold text-crema">Dirección</p><p class="text-tenue">{direccionFull}</p></div>
+        </div>
+        <div class="flex gap-4">
+          <span class="text-xl" aria-hidden="true">🕒</span>
+          <div><p class="font-bold text-crema">Horario</p><p class="text-tenue">{horario}</p></div>
+        </div>
+        <div class="flex gap-4">
+          <span class="text-xl" aria-hidden="true">📞</span>
+          <div><p class="font-bold text-crema">WhatsApp</p><p class="text-tenue">{whatsappDisplay}</p></div>
+        </div>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href={wa} class="inline-flex items-center gap-2.5 rounded-[.6rem] bg-ambar px-6 py-3.5 font-slab font-bold uppercase tracking-[.03em] text-white transition active:scale-95 hover:-translate-y-0.5 hover:bg-[#b90f24]"><span aria-hidden="true">💬</span> Escríbenos por WhatsApp</a>
+        <a href={mapLink} target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 rounded-[.6rem] border-[1.5px] border-borde px-6 py-3.5 font-slab font-bold uppercase tracking-[.03em] text-crema transition active:scale-95 hover:border-ambar hover:text-ambar2"><span aria-hidden="true">🗺️</span> Cómo llegar</a>
+      </div>
+    </div>
+
+    <!-- mapa con anti-hijack: overlay que se quita al hacer clic -->
+    <div class="reveal group relative min-h-80 overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
+      <iframe
+        title="Ubicación de CETAR Training en Laureles, Medellín"
+        src={mapEmbed}
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        class="absolute inset-0 h-full w-full border-0"
+      ></iframe>
+      <button
+        type="button"
+        class="map-overlay absolute inset-0 flex items-center justify-center bg-negro2/40 text-sm font-bold text-crema backdrop-blur-[1px] transition hover:bg-negro2/20"
+        aria-label="Activar el mapa"
+      >
+        <span class="rounded-full bg-negro2/80 px-4 py-2">Toca para interactuar con el mapa</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<script>
+  // anti-hijack: el mapa no captura el scroll hasta que el usuario hace clic
+  document.querySelectorAll<HTMLButtonElement>('.map-overlay').forEach((ov) =>
+    ov.addEventListener('click', () => {
+      ov.style.display = 'none';
+      ov.parentElement?.querySelector('iframe')?.focus();
+    }),
+  );
+</script>

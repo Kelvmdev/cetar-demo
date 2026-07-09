@@ -1,0 +1,27 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Página no encontrada — CETAR Training"
+  description="Esta página no existe. Vuelve al inicio para ver los servicios, el gym y cómo llegar a CETAR Training en Laureles."
+  jsonLd={false}
+  preloadHero={false}
+  noindex={true}
+>
+  <Nav />
+  <main id="contenido" tabindex="-1" class="flex min-h-svh flex-col items-center justify-center px-6 pt-28 text-center">
+    <img src="/img/logo-cetar.png" alt="CETAR Training" width="326" height="64" class="h-12 w-auto" />
+    <p class="mt-8 font-display text-[clamp(3rem,12vw,6rem)] leading-none text-ambar">404</p>
+    <h1 class="mt-2 font-display text-2xl font-normal uppercase">Esta página no existe</h1>
+    <p class="mt-3 max-w-md text-crema/80">No encontramos lo que buscabas, pero el gym sigue abierto.</p>
+    <a
+      href="/"
+      class="mt-8 inline-flex items-center gap-2.5 rounded-[.6rem] bg-ambar px-7 py-4 font-slab font-bold uppercase tracking-[.03em] text-white transition active:scale-95 hover:-translate-y-0.5 hover:bg-[#b90f24]"
+      ><span aria-hidden="true">💪</span> Volver al inicio</a
+    >
+  </main>
+  <Footer />
+</Layout>

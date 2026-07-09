@@ -1,0 +1,25 @@
+# CETAR Training
+
+> Gimnasio en el barrio Laureles (Medellín, Antioquia, Colombia) sin cláusula de permanencia: coaches expertos, rutinas y planes personalizados, personal training, nutrición deportiva, cafetería saludable y comunidad. English friendly — recibimos extranjeros y expats.
+
+CETAR Training está en la Cra 72 #2-46, Laureles, Medellín. Se entrena sin inscripción ni cláusula de permanencia. Contacto por WhatsApp al +57 300 256 2501. Instagram: @cetar_training.
+
+## Servicios
+
+- Rutinas personalizadas: un plan diseñado para tu cuerpo y tu meta.
+- Planes semi-personalizados: grupos pequeños con seguimiento de un coach.
+- Personal training 1 a 1: acompañamiento total de técnica y progreso.
+- Nutrición deportiva: asesoría y suplementación.
+- Cafetería saludable y comunidad de personas con propósito.
+
+## Secciones
+
+- [Servicios](https://cetar-demo.vercel.app/#servicios): rutinas, planes semi y personalizados, personal training, nutrición.
+- [El gym](https://cetar-demo.vercel.app/#el-gym): un gym sin ataduras en Laureles, con comunidad y coaches expertos.
+- [Galería](https://cetar-demo.vercel.app/#galeria): fotos del gimnasio por dentro.
+- [Ubicación](https://cetar-demo.vercel.app/#ubicacion): dirección, mapa y horario.
+
+## Contacto
+
+- [WhatsApp](https://wa.me/573002562501): planes, horarios y cómo empezar a entrenar.
+- [Instagram](https://instagram.com/cetar_training): fotos, rutinas y comunidad.

@@ -1,0 +1,62 @@
+---
+import site from '../data/site.json';
+const wa = site.contacto.whatsappUrl;
+const pilares = site.pilares;
+const { comunidad } = site.marca;
+const h = site.hero;
+---
+
+<header id="inicio" class="relative flex min-h-[100svh] items-center overflow-hidden isolate">
+  <!-- fondo con zoom lento -->
+  <div class="hero-bg absolute inset-0 -z-20"></div>
+  <!-- degradados para legibilidad -->
+  <div class="hero-shade absolute inset-0 -z-10"></div>
+
+  <div class="mx-auto w-full max-w-[1240px] px-6 pb-12 pt-28">
+    <div class="max-w-[700px]">
+      <p class="rise d1 mb-6 flex items-center gap-3.5 font-slab text-[0.9rem] font-semibold uppercase tracking-[.18em] text-crema">
+        <span class="h-0.5 w-10 bg-ambar"></span>{h.eyebrow} · <b class="text-ambar2">{comunidad} comunidad</b>
+      </p>
+
+      <h1 class="rise d2 font-display text-[clamp(2.9rem,7.4vw,6rem)] font-normal uppercase leading-[.92] tracking-[.005em] text-balance" set:html={h.h1}></h1>
+
+      <p class="rise d3 mt-6 max-w-[35rem] text-[clamp(1rem,1.5vw,1.2rem)] leading-relaxed text-crema/90">
+        {h.parrafo}
+      </p>
+
+      <div class="rise d4 mt-9 flex flex-wrap gap-4">
+        <a href={wa} class="inline-flex items-center gap-2.5 rounded-[.6rem] bg-ambar px-7 py-4 font-slab text-[1.05rem] font-bold uppercase tracking-[.03em] text-white transition active:scale-95 hover:-translate-y-0.5 hover:bg-[#b90f24] hover:shadow-[0_14px_34px_-10px_rgba(224,18,43,.75)]"
+          ><span aria-hidden="true">💬</span> {h.ctaPrimario}</a
+        >
+        <a href="#servicios" class="inline-flex items-center gap-2.5 rounded-[.6rem] border-[1.5px] border-white/25 px-7 py-4 font-slab text-[1.05rem] font-bold uppercase tracking-[.03em] text-crema transition active:scale-95 hover:-translate-y-0.5 hover:border-ambar hover:text-ambar2"
+          >{h.ctaSecundario}</a
+        >
+      </div>
+
+      <!-- stats -->
+      <dl class="rise d5 mt-10 flex flex-wrap gap-x-10 gap-y-5 border-t border-white/10 pt-6">
+        {h.stats.map(([n, l]) => (
+          <div>
+            <dt class="font-display text-[1.7rem] leading-none text-ambar">{n}</dt>
+            <dd class="mt-1 font-slab text-[0.8rem] uppercase tracking-[.08em] text-tenue">{l}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </div>
+</header>
+
+<!-- franja de pilares -->
+<div class="relative z-[5] border-t border-white/10 bg-gradient-to-t from-[rgba(10,10,11,.94)] to-[rgba(10,10,11,.6)]">
+  <div class="mx-auto grid max-w-[1240px] grid-cols-2 gap-x-4 gap-y-1 px-6 py-5 md:grid-cols-4">
+    {pilares.map((p, i) => (
+      <div class:list={['flex items-center gap-3.5 px-1 py-2.5', i % 2 === 1 && 'border-l border-white/10 pl-5', i === 2 && 'md:border-l border-white/10 md:pl-5']}>
+        <span class="text-[1.7rem] leading-none" aria-hidden="true">{p.ic}</span>
+        <div>
+          <b class="block font-slab text-[1.05rem] font-semibold uppercase tracking-[.03em]">{p.t}</b>
+          <small class="text-[0.78rem] text-tenue">{p.s}</small>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
