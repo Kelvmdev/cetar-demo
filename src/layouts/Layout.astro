@@ -70,21 +70,8 @@ const ogImage = `${site}/og.jpg`;
       sameAs: [siteData.contacto.instagram],
     })} />}
 
-    <!-- Fuentes: Anton (titulares) · Barlow Condensed (etiquetas) · Barlow (cuerpo) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
+    <!-- Fuentes self-hosted (ver src/styles/fonts.css). Precarga Anton = titular del hero (LCP). -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/anton-400.woff2" crossorigin />
   </head>
   <body class="bg-negro text-crema antialiased">
     <a

@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./fonts.css";
 
 /* Tokens de marca CETAR (gym industrial negro + rojo) — se vuelven utilidades: bg-negro, text-ambar, etc.
    Se conservan los NOMBRES de la plantilla; solo cambia el color, así el sitio entero cambia de piel de una.
