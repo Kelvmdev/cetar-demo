@@ -8,8 +8,8 @@
     "direccionL1": "Cra 72 #2-46",
     "direccionL2": "Laureles, Medellín",
     "direccionFull": "Cra 72 #2-46 — Laureles, Medellín",
-    "horario": "Lun–Vie · 5:00 a.m. – 10:00 p.m. · Sáb y Dom · 7:00 a.m. – 4:00 p.m.",
-    "horarioCorto": "Lun a Dom · horario amplio",
+    "horario": "Lun–Vie · 5:00 a.m. – 9:00 p.m. · Sáb, Dom y festivos · 8:00 a.m. – 2:00 p.m.",
+    "horarioCorto": "Lun–Vie 5 a.m.–9 p.m. · finde 8 a.m.–2 p.m.",
     "mapQuery": "CETAR Training, Cra 72 #2-46, Laureles, Medellín",
     "lat": "6.2454307",
     "lon": "-75.5908821"
